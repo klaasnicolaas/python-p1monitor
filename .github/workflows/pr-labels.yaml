@@ -19,7 +19,6 @@ jobs:
     name: Check PR labels
     runs-on: ubuntu-latest
     permissions:
-      contents: read
       pull-requests: read
     steps:
       - name: 🏷 Verify PR has a valid label
