@@ -53,9 +53,6 @@ jobs:
     environment: release
     needs: release
     permissions: {}
-    env:
-      BLUESKY_IDENTIFIER: ${{ secrets.BLUESKY_IDENTIFIER }}
-      BLUESKY_PASSWORD: ${{ secrets.BLUESKY_PASSWORD }}
     steps:
       - name: 🦋 Post to Bluesky
         uses: myConsciousness/bluesky-post@2d132869a6a51dea18183a26984a09f67744417e # v6
