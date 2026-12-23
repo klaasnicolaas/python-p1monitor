@@ -532,8 +532,8 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "aiohttp", specifier = ">=3.0.0" },
-    { name = "yarl", specifier = ">=1.6.0" },
+    { name = "aiohttp", specifier = ">=3.10.5" },
+    { name = "yarl", specifier = ">=1.9.3" },
 ]
 
 [package.metadata.requires-dev]
