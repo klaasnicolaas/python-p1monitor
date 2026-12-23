@@ -42,7 +42,7 @@ jobs:
       - name: 🏗 Install dependencies
         run: uv sync --locked
       - name: 🚀 Run pytest
-        run: uv run pytest --cov src tests
+        run: uv run pytest -v --cov src tests
       - name: 🏗 Build package
         if: matrix.python == env.DEFAULT_PYTHON
         run: uv build --no-sources
